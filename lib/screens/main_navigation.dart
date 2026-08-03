@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import '../widgets/animated_bottom_nav.dart';
-import 'home_screen.dart';
+import 'home/home_screen.dart';
 import 'favorites_screen.dart';
 import 'explore_screen.dart';
 import 'settings_screen.dart';

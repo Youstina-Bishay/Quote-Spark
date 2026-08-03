@@ -57,11 +57,11 @@ class AppData {
   static IconData iconFor(String name) {
     switch (name) {
       case 'rocket':
-        return Icons.rocket_launch_rounded;
+        return Icons.rocket_launch;
       case 'trophy':
-        return Icons.emoji_events_rounded;
+        return Icons.emoji_events;
       case 'leaf':
-        return Icons.eco_rounded;
+        return Icons.eco;
       case 'briefcase':
         return Icons.work_rounded;
       default:

@@ -5,4 +5,6 @@ class AppAssets{
   static const String onboardingBack="assets/images/onboardingBack.jpg";
   static const String qouteBack="assets/images/qouteBack.jpg";
   static const String startBack="assets/images/startBack.jpg";
+  static const String girl="assets/images/girl.png";
+  static const String boy="assets/images/boy.png";
 }

@@ -59,10 +59,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
         child:Container(
           decoration: BoxDecoration(
             image: DecorationImage(
-              image: AssetImage(
-                _index == _pages.length - 1
-                    ? AppAssets.startBack
-                    : AppAssets.onboardingBack,
+              image: AssetImage(AppAssets.onboardingBack,
               ),
               fit: BoxFit.cover,
               colorFilter: ColorFilter.mode(
@@ -96,23 +93,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                                   Transform.scale(scale: scale, child: child),
                               child: i == _pages.length - 1
                                   ? const SizedBox.shrink()
-                                  : Container(
-                                width: 140,
-                                height: 140,
-                                decoration: BoxDecoration(
-                                  shape: BoxShape.circle,
-                                  gradient: RadialGradient(
-                                    colors: [
-                                      AppColors.purple.withOpacity(0.35),
-                                      AppColors.background,
-                                    ],
+                                  : Image.asset(
+                                    page.image,
+                                width: MediaQuery.of(context).size.width*.5,
                                   ),
-                                ),
-                                child: Image.asset(
-                                  page.image,
-                                  width: 60,
-                                ),
-                              ),
                             ),
                             SizedBox(
                               height: i == _pages.length - 1 ? 180 : 36,
