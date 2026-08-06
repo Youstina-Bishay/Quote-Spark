@@ -61,7 +61,7 @@ class ExploreScreen extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.all(10),
                     decoration: const BoxDecoration(
-                      color: AppColors.purple,
+                      color: AppColors.primary,
                       shape: BoxShape.circle,
                     ),
                     child: const Icon(Icons.search_rounded,
@@ -81,7 +81,7 @@ class ExploreScreen extends StatelessWidget {
                         fontSize: 16,
                         fontWeight: FontWeight.bold)),
                 Text('See All',
-                    style: TextStyle(color: AppColors.purple, fontSize: 13)),
+                    style: TextStyle(color: AppColors.primary, fontSize: 13)),
               ],
             ),
             const SizedBox(height: 14),
@@ -103,7 +103,7 @@ class ExploreScreen extends StatelessWidget {
                         fontSize: 16,
                         fontWeight: FontWeight.bold)),
                 Text('See All',
-                    style: TextStyle(color: AppColors.purple, fontSize: 13)),
+                    style: TextStyle(color: AppColors.primary, fontSize: 13)),
               ],
             ),
             const SizedBox(height: 12),
@@ -120,7 +120,7 @@ class ExploreScreen extends StatelessWidget {
                   children: [
                     CircleAvatar(
                       radius: 24,
-                      backgroundColor: AppColors.purple.withOpacity(0.2),
+                      backgroundColor: AppColors.primary.withOpacity(0.2),
                       backgroundImage:AssetImage(a.imageUrl)
                     ),
                     const SizedBox(width: 12),

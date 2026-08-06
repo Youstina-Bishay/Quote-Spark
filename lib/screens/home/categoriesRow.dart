@@ -21,7 +21,7 @@ class CategoriesRow extends StatelessWidget {
                     fontWeight: FontWeight.bold)),
             Text('See All',
                 style:
-                TextStyle(color: AppColors.purple, fontSize: 13)),
+                TextStyle(color: AppColors.primary, fontSize: 13)),
           ],
         ),
         const SizedBox(height: 14),

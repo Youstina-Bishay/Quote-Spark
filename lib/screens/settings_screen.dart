@@ -16,8 +16,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
   int _accentIndex = 0;
 
   final _accentColors = [
-    AppColors.purple,
-    AppColors.pink,
+    AppColors.primary,
+    AppColors.secondary,
     const Color(0xFF748FFC),
     const Color(0xFF51CF66),
     const Color(0xFFFFA94D),
@@ -115,7 +115,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           Switch(
             value: value,
             onChanged: onChanged,
-            activeColor: AppColors.purple,
+            activeColor: AppColors.primary,
           ),
         ],
       ),

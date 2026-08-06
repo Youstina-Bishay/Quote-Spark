@@ -81,7 +81,7 @@ class _SplashScreenState extends State<SplashScreen>
                       borderRadius: BorderRadius.circular(28),
                       boxShadow: [
                         BoxShadow(
-                          color: AppColors.purple.withOpacity(0.5),
+                          color: AppColors.primary.withOpacity(0.5),
                           blurRadius: 30,
                           spreadRadius: 2,
                         ),
@@ -107,7 +107,7 @@ class _SplashScreenState extends State<SplashScreen>
                             style: TextStyle(
                               fontSize: 30,
                               fontWeight: FontWeight.bold,
-                              color: AppColors.purple,
+                              color: AppColors.primary,
 
                             ),
                           ),
@@ -128,7 +128,7 @@ class _SplashScreenState extends State<SplashScreen>
                     child: CircularProgressIndicator(
                       strokeWidth: 2.5,
                       valueColor:
-                          AlwaysStoppedAnimation<Color>(AppColors.purple),
+                          AlwaysStoppedAnimation<Color>(AppColors.primary),
                     ),
                   ),
                 ],

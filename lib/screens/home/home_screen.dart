@@ -121,20 +121,20 @@ class _HomeScreenState extends State<HomeScreen>
         padding: const EdgeInsets.symmetric(vertical: 15,horizontal: 0),
         decoration: BoxDecoration(
           color: isHighlighted
-              ? AppColors.pink.withOpacity(0.15)
+              ? AppColors.secondary.withOpacity(0.15)
               : AppColors.surface,
           borderRadius: BorderRadius.circular(16),
         ),
         child: Column(
           children: [
             Icon(icon,
-                color: isHighlighted ? AppColors.pink : AppColors.textPrimary,
+                color: isHighlighted ? AppColors.secondary : AppColors.textPrimary,
                 size: 20),
             const SizedBox(height: 6),
             Text(label,
                 style: TextStyle(
                     color: isHighlighted
-                        ? AppColors.pink
+                        ? AppColors.secondary
                         : AppColors.textSecondary,
                     fontSize: 11)),
           ],

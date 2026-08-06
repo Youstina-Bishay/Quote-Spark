@@ -120,7 +120,7 @@ class _QuoteDetailsScreenState extends State<QuoteDetailsScreen> {
                   icon: _isFavorite
                       ? Icons.favorite_rounded
                       : Icons.favorite_border_rounded,
-                  color: AppColors.pink,
+                  color: AppColors.secondary,
                   onTap: _toggleFavorite,
                 ),
 
