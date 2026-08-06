@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:quotespark_app/constants/appAssets.dart';
+import 'package:quotespark_app/constants/size.dart';
 import '../data/app_data.dart';
 import '../theme/app_theme.dart';
 import '../widgets/category_chip.dart';
@@ -14,30 +16,62 @@ class ExploreScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            const Text('Explore',
-                style: TextStyle(
-                    color: AppColors.textPrimary,
-                    fontSize: 22,
-                    fontWeight: FontWeight.bold)),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: [
+                const Text('Explore',
+                    style: TextStyle(
+                        color: AppColors.textPrimary,
+                        fontSize: 22,
+                        fontWeight: FontWeight.bold)),
+                Container(
+                  padding: const EdgeInsets.all(8),
+                  decoration: BoxDecoration(
+                    color: AppColors.surface,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: const Icon(Icons.grid_view_rounded,
+                      color: AppColors.textPrimary, size: 20),
+                ),
+              ],
+            ),
             const SizedBox(height: 16),
+
             Container(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.only(left: 20, right: 6),
+              height: ScreenSize.height(context)*.06,
               decoration: BoxDecoration(
                 color: AppColors.surface,
-                borderRadius: BorderRadius.circular(16),
+                borderRadius: BorderRadius.circular(20),
               ),
-              child: const TextField(
-                style: TextStyle(color: AppColors.textPrimary),
-                decoration: InputDecoration(
-                  hintText: 'Search quotes, authors...',
-                  hintStyle: TextStyle(color: AppColors.textSecondary),
-                  border: InputBorder.none,
-                  icon: Icon(Icons.search_rounded,
-                      color: AppColors.textSecondary),
-                ),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: TextField(
+                      style: const TextStyle(color: AppColors.textPrimary),
+                      decoration: InputDecoration(
+                        hintText: 'Search quotes, authors...',
+                        hintStyle:
+                        const TextStyle(color: AppColors.textSecondary),
+                        border: InputBorder.none,
+                        isDense: true,
+                      ),
+                    ),
+                  ),
+                  Container(
+                    padding: const EdgeInsets.all(10),
+                    decoration: const BoxDecoration(
+                      color: AppColors.purple,
+                      shape: BoxShape.circle,
+                    ),
+                    child: const Icon(Icons.search_rounded,
+                        color: Colors.white, size: 18),
+                  ),
+                ],
               ),
             ),
             const SizedBox(height: 26),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: const [
@@ -51,6 +85,7 @@ class ExploreScreen extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 14),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: AppData.categories
@@ -58,6 +93,7 @@ class ExploreScreen extends StatelessWidget {
                   .toList(),
             ),
             const SizedBox(height: 26),
+
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: const [
@@ -71,8 +107,9 @@ class ExploreScreen extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 12),
+
             ...AppData.authors.map(
-              (a) => Container(
+                  (a) => Container(
                 margin: const EdgeInsets.only(bottom: 12),
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
@@ -82,14 +119,9 @@ class ExploreScreen extends StatelessWidget {
                 child: Row(
                   children: [
                     CircleAvatar(
-                      radius: 22,
-                      backgroundColor: AppColors.purple.withOpacity(0.3),
-                      child: Text(
-                        a.name[0],
-                        style: const TextStyle(
-                            color: AppColors.textPrimary,
-                            fontWeight: FontWeight.bold),
-                      ),
+                      radius: 24,
+                      backgroundColor: AppColors.purple.withOpacity(0.2),
+                      backgroundImage:AssetImage(a.imageUrl)
                     ),
                     const SizedBox(width: 12),
                     Expanded(

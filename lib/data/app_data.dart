@@ -73,14 +73,17 @@ class AppData {
     AuthorModel(
       name: 'Albert Einstein',
       quote: 'The important thing is to never stop questioning.',
+      imageUrl: ""
     ),
     AuthorModel(
       name: 'Oscar Wilde',
       quote: 'Be yourself; everyone else is already taken.',
+        imageUrl: ""
     ),
     AuthorModel(
       name: 'Maya Angelou',
       quote: 'You may not control all the events that happen to you.',
+        imageUrl: ""
     ),
   ];
 }
