@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import '../data/app_data.dart';
 import '../theme/app_theme.dart';
 import '../widgets/quote_card.dart';
-import 'quote_details_screen.dart';
+import 'qoute_details/quote_details_screen.dart';
 
 class FavoritesScreen extends StatefulWidget {
   const FavoritesScreen({super.key});
@@ -44,7 +44,7 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                         crossAxisCount: 2,
                         mainAxisSpacing: 14,
                         crossAxisSpacing: 14,
-                        childAspectRatio: 0.85,
+                        childAspectRatio: .8,
                       ),
                       itemBuilder: (context, i) {
                         final quote = favorites[i];

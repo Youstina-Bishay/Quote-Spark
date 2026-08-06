@@ -5,7 +5,7 @@ import 'package:quotespark_app/screens/home/qoute_widget.dart';
 import '../../data/app_data.dart';
 import '../../theme/app_theme.dart';
 import '../../widgets/category_chip.dart';
-import '../quote_details_screen.dart';
+import '../qoute_details/quote_details_screen.dart';
 import 'categoriesRow.dart';
 
 class HomeScreen extends StatefulWidget {

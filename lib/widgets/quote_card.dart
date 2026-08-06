@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:quotespark_app/constants/appAssets.dart';
 import '../models/quote_model.dart';
 import '../theme/app_theme.dart';
 
@@ -42,48 +43,62 @@ class _QuoteCardState extends State<QuoteCard> {
           child: Container(
             padding: const EdgeInsets.all(16),
             decoration: BoxDecoration(
-              gradient: AppColors.primaryGradient,
               borderRadius: BorderRadius.circular(20),
+              image: DecorationImage(
+                  image: AssetImage(
+                    AppAssets.qouteBack3,
+                  ),
+                  colorFilter: ColorFilter.mode(Colors.black.withOpacity(.4), BlendMode.darken),
+                  fit: BoxFit.fill),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withOpacity(0.2),
+                  blurRadius: 10,
+                  offset: const Offset(0, 4),
+                ),
+              ],
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    const Icon(Icons.format_quote_rounded,
-                        color: Colors.white70, size: 22),
-                    GestureDetector(
-                      onTap: widget.onFavoriteTap,
-                      child: Icon(
-                        widget.quote.isFavorite
-                            ? Icons.favorite_rounded
-                            : Icons.favorite_border_rounded,
-                        color: Colors.white,
-                        size: 20,
+
+                    Align(
+                      alignment: Alignment.topRight,
+                      child: GestureDetector(
+                        onTap: widget.onFavoriteTap,
+                        child: Icon(
+                          widget.quote.isFavorite
+                              ? Icons.favorite_rounded
+                              : Icons.favorite_border_rounded,
+                          color: const Color(0xffff5f96),
+                          size: 20,
+                        ),
                       ),
                     ),
-                  ],
-                ),
-                const SizedBox(height: 10),
+                const SizedBox(height: 12),
+
                 Text(
                   widget.quote.text,
                   maxLines: 4,
+                  softWrap: true,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
                     color: Colors.white,
-                    fontSize: 14,
+                    fontSize: 13.5,
                     fontWeight: FontWeight.w600,
                     height: 1.4,
                   ),
                 ),
-                const SizedBox(height: 10),
-                Text(
-                  '— ${widget.quote.author}',
-                  style: const TextStyle(
-                    color: Colors.white70,
-                    fontSize: 12,
-                    fontStyle: FontStyle.italic,
+                SizedBox(height: 30,),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: Text(
+                    '— ${widget.quote.author}',
+                    style: const TextStyle(
+                      color: Colors.white70,
+                      fontSize: 11.5,
+                      fontStyle: FontStyle.italic,
+                    ),
                   ),
                 ),
               ],
