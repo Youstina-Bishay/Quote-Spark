@@ -16,7 +16,7 @@ class QuoteModel {
 
 class CategoryModel {
   final String name;
-  final String icon; // اسم الأيقونة من Icons عن طريق IconData مباشرة في الداتا
+  final String icon;
   final int colorIndex;
 
   CategoryModel({

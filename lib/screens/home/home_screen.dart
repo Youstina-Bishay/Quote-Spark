@@ -116,7 +116,7 @@ class _HomeScreenState extends State<HomeScreen>
       },
       child: AnimatedContainer(
         height: ScreenSize.height(context)*.1,
-        width: ScreenSize.width(context)*.2,
+        width: ScreenSize.width(context)*.25,
         duration: const Duration(milliseconds: 200),
         padding: const EdgeInsets.symmetric(vertical: 15,horizontal: 0),
         decoration: BoxDecoration(

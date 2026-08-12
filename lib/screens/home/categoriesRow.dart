@@ -9,6 +9,8 @@ class CategoriesRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final categories = AppData.categories;
+
     return Column(
       children: [
         Row(
@@ -27,7 +29,17 @@ class CategoriesRow extends StatelessWidget {
         const SizedBox(height: 14),
         Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: AppData.categories
+          children: categories
+              .take(2)
+              .map((c) => CategoryChip(category: c))
+              .toList(),
+        ),
+        const SizedBox(height: 14),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: categories
+              .skip(2)
+              .take(2)
               .map((c) => CategoryChip(category: c))
               .toList(),
         ),

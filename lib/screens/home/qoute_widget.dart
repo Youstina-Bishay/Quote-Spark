@@ -19,7 +19,7 @@ class qoute_widget extends StatelessWidget {
       clipBehavior: Clip.none,
       children: [
         Container(
-          height: ScreenSize.height(context) * .28,
+          height: ScreenSize.height(context) * .25,
           padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
             gradient: AppColors.primaryGradient,
@@ -37,17 +37,17 @@ class qoute_widget extends StatelessWidget {
 
                 ],
               ),
-              const SizedBox(height: 12),
+              const SizedBox(height: 8),
               SizedBox(
-                width: ScreenSize.width(context) * .45,
+                width: ScreenSize.width(context) * .5,
                 child: Text(
                   dailyQuote.text,
                   style: const TextStyle(
                       color: Colors.white,
-                      fontSize: 20,
-                      fontWeight: FontWeight.w700,
-                      height: 2,
-                      wordSpacing: 1.5),
+                      fontSize: 18,
+                      fontWeight: FontWeight.w600,
+                      height: 1.5,
+                      wordSpacing: 1),
                 ),
               ),
               Spacer(),
@@ -59,12 +59,12 @@ class qoute_widget extends StatelessWidget {
         ),
         Positioned(
             bottom: 0,
-            top: -80,
-            right: -80,
+            top: -60,
+            right: -65,
             child: Image.asset(
               AppAssets.boy,
-              width: ScreenSize.width(context)*.7,
-              height: ScreenSize.height(context)*.6,
+              width: ScreenSize.width(context)*.76,
+              height: ScreenSize.height(context)*.72,
             ))
       ],
     );

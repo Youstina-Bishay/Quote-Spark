@@ -18,8 +18,9 @@ class CategoryChip extends StatelessWidget {
       onTap: onTap,
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
-        width: ScreenSize.width(context) * .2,
-        padding: const EdgeInsets.only(top: 15),
+        width: ScreenSize.width(context) * .44,
+        height: ScreenSize.height(context) * .13,
+        padding: const EdgeInsets.only(top: 14),
         decoration: BoxDecoration(
           gradient: LinearGradient(
               begin: Alignment.topCenter,
@@ -30,11 +31,11 @@ class CategoryChip extends StatelessWidget {
         ),
         child: Column(
           children: [
-            Icon(AppData.iconFor(category.icon), color: color, size: 30),
-            const SizedBox(height: 8),
+            Icon(AppData.iconFor(category.icon), color: color, size: 38),
+            const SizedBox(height: 10),
             Container(
               width: double.infinity,
-              padding: const EdgeInsets.symmetric(vertical: 8),
+              padding: const EdgeInsets.symmetric(vertical: 10),
               decoration: BoxDecoration(
                 color: Colors.black.withOpacity(.4),
                 borderRadius: BorderRadius.only(
@@ -46,7 +47,7 @@ class CategoryChip extends StatelessWidget {
                 category.name,
                 style: const TextStyle(
                   color: AppColors.textPrimary,
-                  fontSize: 15,
+                  fontSize: 14,
                   fontWeight: FontWeight.w500,
                 ),
                 textAlign: TextAlign.center,

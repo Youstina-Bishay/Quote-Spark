@@ -23,9 +23,8 @@ class SpeechBubbleCard extends StatelessWidget {
           sigmaY: 1,
         ),
         child: Container(
-          width: ScreenSize.width(context)*.7,
-          height: ScreenSize.height(context)*.5,
-
+          width: ScreenSize.width(context) * .7,
+          height: ScreenSize.height(context) * .5,
           padding: const EdgeInsets.all(24),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(28),
@@ -38,12 +37,10 @@ class SpeechBubbleCard extends StatelessWidget {
                 Colors.white.withOpacity(.05),
               ],
             ),
-
             border: Border.all(
               color: Colors.white.withOpacity(.3),
               width: 1.2,
             ),
-
             boxShadow: [
               BoxShadow(
                 color: const Color(0xff8B5CF6).withOpacity(.25),
@@ -52,19 +49,15 @@ class SpeechBubbleCard extends StatelessWidget {
               ),
             ],
           ),
-
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-
               const Icon(
                 Icons.format_quote,
                 color: Colors.white,
                 size: 34,
               ),
-
               const SizedBox(height: 18),
-
               Text(
                 text,
                 style: const TextStyle(
@@ -74,9 +67,7 @@ class SpeechBubbleCard extends StatelessWidget {
                   fontWeight: FontWeight.w600,
                 ),
               ),
-
-              const SizedBox(height: 20),
-
+              Spacer(),
               Text(
                 "— $author",
                 style: TextStyle(

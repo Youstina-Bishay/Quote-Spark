@@ -86,9 +86,22 @@ class ExploreScreen extends StatelessWidget {
             ),
             const SizedBox(height: 14),
 
+            // الصف الأول: أول اتنين كاتيجوري
             Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: AppData.categories
+                  .take(2)
+                  .map((c) => CategoryChip(category: c))
+                  .toList(),
+            ),
+            const SizedBox(height: 14),
+
+            // الصف الثاني: الاتنين اللي بعدهم
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              children: AppData.categories
+                  .skip(2)
+                  .take(2)
                   .map((c) => CategoryChip(category: c))
                   .toList(),
             ),
@@ -119,9 +132,9 @@ class ExploreScreen extends StatelessWidget {
                 child: Row(
                   children: [
                     CircleAvatar(
-                      radius: 24,
-                      backgroundColor: AppColors.primary.withOpacity(0.2),
-                      backgroundImage:AssetImage(a.imageUrl)
+                        radius: 24,
+                        backgroundColor: AppColors.primary.withOpacity(0.2),
+                        backgroundImage:AssetImage(a.imageUrl)
                     ),
                     const SizedBox(width: 12),
                     Expanded(

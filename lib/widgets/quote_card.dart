@@ -89,7 +89,7 @@ class _QuoteCardState extends State<QuoteCard> {
                     height: 1.4,
                   ),
                 ),
-                SizedBox(height: 30,),
+Spacer(),
                 Align(
                   alignment: Alignment.centerLeft,
                   child: Text(
