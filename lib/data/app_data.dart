@@ -9,43 +9,7 @@ class AppData {
     category: 'Motivation',
   );
 
-  static final List<QuoteModel> quotes = [
-    QuoteModel(
-      id: '1',
-      text: 'It does not matter how slowly you go as long as you do not stop.',
-      author: 'Confucius',
-      category: 'Motivation',
-      isFavorite: true,
-    ),
-    QuoteModel(
-      id: '2',
-      text: 'The only way to do great work is to love what you do.',
-      author: 'Steve Jobs',
-      category: 'Success',
-      isFavorite: true,
-    ),
-    QuoteModel(
-      id: '3',
-      text: "Believe you can and you're halfway there.",
-      author: 'Theodore Roosevelt',
-      category: 'Life',
-      isFavorite: true,
-    ),
-    QuoteModel(
-      id: '4',
-      text: "Don't watch the clock; do what it does. Keep going.",
-      author: 'Sam Levenson',
-      category: 'Motivation',
-      isFavorite: true,
-    ),
-    QuoteModel(
-      id: '5',
-      text: 'Success is not final, failure is not fatal: it is the courage to continue that counts.',
-      author: 'Winston Churchill',
-      category: 'Success',
-      isFavorite: true,
-    ),
-  ];
+
 
   static final List<CategoryModel> categories = [
     CategoryModel(name: 'Motivation', icon: 'rocket', colorIndex: 0),

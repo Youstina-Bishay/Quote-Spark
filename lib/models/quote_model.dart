@@ -3,7 +3,7 @@ class QuoteModel {
   final String text;
   final String author;
   final String category;
-  bool isFavorite;
+   bool isFavorite;
 
   QuoteModel({
     required this.id,
@@ -12,6 +12,13 @@ class QuoteModel {
     required this.category,
     this.isFavorite = false,
   });
+
+  factory QuoteModel.fromJson(Map<String, dynamic> json){
+    return QuoteModel(id: json["id"],
+        text: json["text"],
+        author: json["author"],
+        category: json["category"]);
+  }
 }
 
 class CategoryModel {
@@ -31,5 +38,6 @@ class AuthorModel {
   final String quote;
   final String imageUrl;
 
-  AuthorModel({required this.name, required this.quote, required this.imageUrl});
+  AuthorModel(
+      {required this.name, required this.quote, required this.imageUrl});
 }
