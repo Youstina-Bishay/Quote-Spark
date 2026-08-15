@@ -5,24 +5,238 @@
     "author": "Confucius",
     "category": "Motivation"
   },
-   {
+  {
     "id": "2",
-    "text": "It does not matter how slowly you go as long as you do not stop.",
-    "author": "Confucius",
-    "category": "Motivation"
+    "text": "The only way to do great work is to love what you do.",
+    "author": "Steve Jobs",
+    "category": "Success"
   },
-   {
+  {
     "id": "3",
-    "text": "It does not matter how slowly you go as long as you do not stop.",
-    "author": "Confucius",
+    "text": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt",
     "category": "Motivation"
   },
-   {
+  {
     "id": "4",
-    "text": "It does not matter how slowly you go as long as you do not stop.",
-    "author": "Confucius",
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "author": "Winston Churchill",
+    "category": "Success"
+  },
+  {
+    "id": "5",
+    "text": "The future depends on what you do today.",
+    "author": "Mahatma Gandhi",
+    "category": "Life"
+  },
+  {
+    "id": "6",
+    "text": "Dream big and dare to fail.",
+    "author": "Norman Vincent Peale",
+    "category": "Dreams"
+  },
+  {
+    "id": "7",
+    "text": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky",
+    "category": "Courage"
+  },
+  {
+    "id": "8",
+    "text": "Happiness depends upon ourselves.",
+    "author": "Aristotle",
+    "category": "Happiness"
+  },
+  {
+    "id": "9",
+    "text": "In the middle of difficulty lies opportunity.",
+    "author": "Albert Einstein",
+    "category": "Life"
+  },
+  {
+    "id": "10",
+    "text": "Everything you've ever wanted is on the other side of fear.",
+    "author": "George Addair",
+    "category": "Courage"
+  },
+  {
+    "id": "11",
+    "text": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe",
     "category": "Motivation"
+  },
+  {
+    "id": "12",
+    "text": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson",
+    "category": "Motivation"
+  },
+  {
+    "id": "13",
+    "text": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain",
+    "category": "Success"
+  },
+  {
+    "id": "14",
+    "text": "What you think, you become. What you feel, you attract.",
+    "author": "Buddha",
+    "category": "Mindset"
+  },
+  {
+    "id": "15",
+    "text": "Your limitation—it's only your imagination.",
+    "author": "Unknown",
+    "category": "Mindset"
+  },
+  {
+    "id": "16",
+    "text": "Great things are done by a series of small things brought together.",
+    "author": "Vincent van Gogh",
+    "category": "Success"
+  },
+  {
+    "id": "17",
+    "text": "Do something today that your future self will thank you for.",
+    "author": "Sean Patrick Flanery",
+    "category": "Future"
+  },
+  {
+    "id": "18",
+    "text": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela",
+    "category": "Motivation"
+  },
+  {
+    "id": "19",
+    "text": "The best way to predict the future is to create it.",
+    "author": "Peter Drucker",
+    "category": "Future"
+  },
+  {
+    "id": "20",
+    "text": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu",
+    "category": "Life"
+  },
+  {
+    "id": "21",
+    "text": "Be yourself; everyone else is already taken.",
+    "author": "Oscar Wilde",
+    "category": "Life"
+  },
+  {
+    "id": "22",
+    "text": "The harder you work for something, the greater you'll feel when you achieve it.",
+    "author": "Unknown",
+    "category": "Success"
+  },
+  {
+    "id": "23",
+    "text": "Don't be afraid to give up the good to go for the great.",
+    "author": "John D. Rockefeller",
+    "category": "Success"
+  },
+  {
+    "id": "24",
+    "text": "If you want to fly, give up everything that weighs you down.",
+    "author": "Toni Morrison",
+    "category": "Freedom"
+  },
+  {
+    "id": "25",
+    "text": "Difficult roads often lead to beautiful destinations.",
+    "author": "Unknown",
+    "category": "Life"
+  },
+  {
+    "id": "26",
+    "text": "You are never too old to set another goal or to dream a new dream.",
+    "author": "C. S. Lewis",
+    "category": "Dreams"
+  },
+  {
+    "id": "27",
+    "text": "Keep your face always toward the sunshine, and shadows will fall behind you.",
+    "author": "Walt Whitman",
+    "category": "Happiness"
+  },
+  {
+    "id": "28",
+    "text": "Turn your wounds into wisdom.",
+    "author": "Oprah Winfrey",
+    "category": "Wisdom"
+  },
+  {
+    "id": "29",
+    "text": "Nothing will work unless you do.",
+    "author": "Maya Angelou",
+    "category": "Success"
+  },
+  {
+    "id": "30",
+    "text": "Stay hungry. Stay foolish.",
+    "author": "Steve Jobs",
+    "category": "Mindset"
+  },
+  {
+    "id": "31",
+    "text": "Every moment is a fresh beginning.",
+    "author": "T. S. Eliot",
+    "category": "Life"
+  },
+  {
+    "id": "32",
+    "text": "The only impossible journey is the one you never begin.",
+    "author": "Tony Robbins",
+    "category": "Motivation"
+  },
+  {
+    "id": "33",
+    "text": "Don't count the days, make the days count.",
+    "author": "Muhammad Ali",
+    "category": "Life"
+  },
+  {
+    "id": "34",
+    "text": "Act as if what you do makes a difference. It does.",
+    "author": "William James",
+    "category": "Motivation"
+  },
+  {
+    "id": "35",
+    "text": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius",
+    "category": "Mindset"
+  },
+  {
+    "id": "36",
+    "text": "A little progress each day adds up to big results.",
+    "author": "Unknown",
+    "category": "Progress"
+  },
+  {
+    "id": "37",
+    "text": "The greatest glory in living lies not in never falling, but in rising every time we fall.",
+    "author": "Nelson Mandela",
+    "category": "Courage"
+  },
+  {
+    "id": "38",
+    "text": "What we achieve inwardly will change outer reality.",
+    "author": "Plutarch",
+    "category": "Mindset"
+  },
+  {
+    "id": "39",
+    "text": "Be so good they can't ignore you.",
+    "author": "Steve Martin",
+    "category": "Success"
+  },
+  {
+    "id": "40",
+    "text": "Small steps every day.",
+    "author": "Unknown",
+    "category": "Progress"
   }
-
-
 ]

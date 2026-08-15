@@ -1,5 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:quotespark_app/data/repositories/quote_repository_impl.dart';
+import 'package:quotespark_app/presentation/cubit/quote_cubit.dart';
 import '../constants/appAssets.dart';
+import '../data/dataSources/quote_local_data_source.dart';
 import '../theme/app_theme.dart';
 import 'main_navigation.dart';
 
@@ -7,6 +11,7 @@ class _OnboardData {
   final String image;
   final String title;
   final String description;
+
   const _OnboardData(this.image, this.title, this.description);
 }
 
@@ -22,7 +27,7 @@ const _pages = [
     'Save your favorite quotes and build your own inspiration library.',
   ),
   _OnboardData(
-   AppAssets.startBack,
+    AppAssets.startBack,
     'Start',
     'Start your journey toward daily motivation and personal growth.',
   ),
@@ -38,10 +43,18 @@ class OnboardingScreen extends StatefulWidget {
 class _OnboardingScreenState extends State<OnboardingScreen> {
   final _controller = PageController();
   int _index = 0;
+
   void _next() {
     if (_index == _pages.length - 1) {
       Navigator.of(context).pushReplacement(
-        MaterialPageRoute(builder: (_) => const MainNavigation()),
+        MaterialPageRoute(
+            builder: (_) => BlocProvider(
+                create: (context) {
+                  final dataSource = QuoteLocalDataSource();
+                  final repository = QuoteRepositoryImpl(dataSource);
+                  return QuoteCubit(repository);
+                },
+                child: const MainNavigation())),
       );
     } else {
       _controller.nextPage(
@@ -56,10 +69,11 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
     return Scaffold(
       backgroundColor: AppColors.background,
       body: SafeArea(
-        child:Container(
+        child: Container(
           decoration: BoxDecoration(
             image: DecorationImage(
-              image: AssetImage(AppAssets.onboardingBack,
+              image: AssetImage(
+                AppAssets.onboardingBack,
               ),
               fit: BoxFit.cover,
               colorFilter: ColorFilter.mode(
@@ -94,9 +108,10 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                               child: i == _pages.length - 1
                                   ? const SizedBox.shrink()
                                   : Image.asset(
-                                    page.image,
-                                width: MediaQuery.of(context).size.width*.5,
-                                  ),
+                                      page.image,
+                                      width: MediaQuery.of(context).size.width *
+                                          .5,
+                                    ),
                             ),
                             SizedBox(
                               height: i == _pages.length - 1 ? 180 : 36,
@@ -136,7 +151,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                     width: active ? 22 : 8,
                     height: 8,
                     decoration: BoxDecoration(
-                      color: active ? AppColors.primary : AppColors.surfaceLight,
+                      color:
+                          active ? AppColors.primary : AppColors.surfaceLight,
                       borderRadius: BorderRadius.circular(4),
                     ),
                   );

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:quotespark_app/constants/appAssets.dart';
-import '../models/quote_model.dart';
+import '../data/models/quote_model.dart';
 import '../theme/app_theme.dart';
 
 /// كارت اقتباس صغير بيتحط في الليست (Favorites / Home)

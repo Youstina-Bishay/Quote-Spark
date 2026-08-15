@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:quotespark_app/constants/size.dart';
 import '../data/app_data.dart';
-import '../models/quote_model.dart';
+import '../data/models/category_model.dart';
+import '../data/models/quote_model.dart';
 import '../theme/app_theme.dart';
 
-/// شيب مربع للفئة زي اللي في Home / Explore
 class CategoryChip extends StatelessWidget {
   final CategoryModel category;
   final VoidCallback? onTap;

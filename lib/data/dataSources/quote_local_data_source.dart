@@ -1,8 +1,11 @@
-import 'package:flutter/services.dart';
-import 'package:quotespark_app/models/quote_model.dart';
-import 'dart:convert';
+import 'dart:math';
 
-class QuoteService {
+import 'package:quotespark_app/data/models/quote_model.dart';
+import 'dart:convert';
+import 'package:flutter/services.dart';
+import 'package:quotespark_app/domain/entities/quote_entity.dart';
+
+ class QuoteLocalDataSource {
   Future<List<QuoteModel>> getQuotes() async {
     // 1️⃣ Read the JSON file from assets as a String
     final jsonString = await rootBundle.loadString("assets/data/quote.json");
@@ -17,5 +20,13 @@ class QuoteService {
     }).toList();
 
     return quotes;
+  }
+  Future<QuoteModel> getDailyQuote()async{
+    final quotes= await getQuotes();
+    if(quotes.isEmpty){
+      throw Exception('No quotes available');
+    }
+    final randomIndex=Random().nextInt(quotes.length);
+    return quotes[randomIndex];
   }
 }

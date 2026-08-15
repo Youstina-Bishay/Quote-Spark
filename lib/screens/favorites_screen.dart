@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:quotespark_app/screens/quote_details/quote_details_screen.dart';
 import '../data/app_data.dart';
 import '../theme/app_theme.dart';
 import '../widgets/quote_card.dart';
-import 'qoute_details/quote_details_screen.dart';
 
 class FavoritesScreen extends StatefulWidget {
   const FavoritesScreen({super.key});

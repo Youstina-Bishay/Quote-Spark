@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:quotespark_app/services/qoute_service.dart';
+import 'package:quotespark_app/services/quote_service.dart';
 import 'theme/app_theme.dart';
 import 'screens/splash_screen.dart';
 

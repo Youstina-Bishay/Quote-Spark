@@ -1,7 +1,46 @@
 import 'package:flutter/material.dart';
-import '../models/quote_model.dart';
+import 'models/auther_model.dart';
+import 'models/category_model.dart';
+import 'models/quote_model.dart';
 
 class AppData {
+  static final quotes = [
+    QuoteModel(
+      id: '1',
+      text: 'It does not matter how slowly you go as long as you do not stop.',
+      author: 'Confucius',
+      category: 'Motivation',
+      isFavorite: false,
+    ),
+    QuoteModel(
+      id: '2',
+      text: 'The only way to do great work is to love what you do.',
+      author: 'Steve Jobs',
+      category: 'Success',
+      isFavorite: false,
+    ),
+    QuoteModel(
+      id: '3',
+      text: 'Believe you can and you are halfway there.',
+      author: 'Theodore Roosevelt',
+      category: 'Motivation',
+      isFavorite: false,
+    ),
+    QuoteModel(
+      id: '4',
+      text: 'Success is not final, failure is not fatal.',
+      author: 'Winston Churchill',
+      category: 'Success',
+      isFavorite: false,
+    ),
+    QuoteModel(
+      id: '5',
+      text: 'The future depends on what you do today.',
+      author: 'Mahatma Gandhi',
+      category: 'Life',
+      isFavorite: false,
+    ),
+  ];
   static final dailyQuote = QuoteModel(
     id: 'daily1',
     text: 'The best way to predict the future is to create it.',

@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:quotespark_app/domain/entities/quote_entity.dart';
 
 import '../../constants/appAssets.dart';
 import '../../constants/size.dart';
-import '../../models/quote_model.dart';
+import '../../data/models/quote_model.dart';
 import '../../theme/app_theme.dart';
 
 class qoute_widget extends StatelessWidget {
@@ -11,7 +12,7 @@ class qoute_widget extends StatelessWidget {
     required this.dailyQuote,
   });
 
-  final QuoteModel dailyQuote;
+  final QuoteEntity dailyQuote;
 
   @override
   Widget build(BuildContext context) {

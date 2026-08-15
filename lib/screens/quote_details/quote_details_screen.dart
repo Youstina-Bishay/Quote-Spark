@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:quotespark_app/screens/qoute_details/speechBubbleCard.dart';
+import 'package:quotespark_app/screens/quote_details/speechBubbleCard.dart';
 import '../../constants/appAssets.dart';
-import '../../models/quote_model.dart';
+import '../../data/models/quote_model.dart';
 import '../../theme/app_theme.dart';
 import 'animatedIconButton.dart';
 import 'circleButton.dart';

@@ -21,23 +21,4 @@ class QuoteModel {
   }
 }
 
-class CategoryModel {
-  final String name;
-  final String icon;
-  final int colorIndex;
 
-  CategoryModel({
-    required this.name,
-    required this.icon,
-    required this.colorIndex,
-  });
-}
-
-class AuthorModel {
-  final String name;
-  final String quote;
-  final String imageUrl;
-
-  AuthorModel(
-      {required this.name, required this.quote, required this.imageUrl});
-}
